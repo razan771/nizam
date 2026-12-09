@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.nizam.app.domain.engine.HabitStreakCalculatorTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-07T16:59:26" hostname="RAZAN" time="0.003">
+  <properties/>
+  <testcase name="restarts streak at 1 if a day was skipped before keeping habit" classname="com.nizam.app.domain.engine.HabitStreakCalculatorTest" time="0.003"/>
+  <testcase name="increments streak on consecutive end-of-day completion" classname="com.nizam.app.domain.engine.HabitStreakCalculatorTest" time="0.0"/>
+  <testcase name="resets current streak when habit is not kept while preserving best streak" classname="com.nizam.app.domain.engine.HabitStreakCalculatorTest" time="0.0"/>
+  <testcase name="does not double count when evaluated twice on same day" classname="com.nizam.app.domain.engine.HabitStreakCalculatorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

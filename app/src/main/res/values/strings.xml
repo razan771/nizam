@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">نظام</string>
+    <string name="widget_label">توازن نظام</string>
+    <string name="widget_description">يعرض دائرة التوازن ذات الثمانية قطاعات مع اختصارات سريعة للمنبه الصوتي والأدوات.</string>
+</resources>

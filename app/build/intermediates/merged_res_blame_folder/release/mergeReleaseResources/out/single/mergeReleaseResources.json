@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.nizam.app-release-65:/xml_nizam_widget_info.xml.flat",
+        "source": "com.nizam.app-main-66:/xml/nizam_widget_info.xml"
+    },
+    {
+        "merged": "com.nizam.app-release-65:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.nizam.app-main-66:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.nizam.app-release-65:/drawable_ic_nizam_notification.xml.flat",
+        "source": "com.nizam.app-main-66:/drawable/ic_nizam_notification.xml"
+    }
+]

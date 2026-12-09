@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.nizam.app.domain.engine.SavingsGoalCalculatorTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-07T16:59:22" hostname="RAZAN" time="0.016">
+  <properties/>
+  <testcase name="rejects non-positive deposit amounts" classname="com.nizam.app.domain.engine.SavingsGoalCalculatorTest" time="0.0"/>
+  <testcase name="calculates initial progress and remaining amount" classname="com.nizam.app.domain.engine.SavingsGoalCalculatorTest" time="0.012"/>
+  <testcase name="applies deposit and marks goal reached when target is met" classname="com.nizam.app.domain.engine.SavingsGoalCalculatorTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

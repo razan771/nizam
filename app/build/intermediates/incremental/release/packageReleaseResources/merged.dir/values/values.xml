@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nizam_background">#F6F8F7</color>
+    <color name="nizam_primary">#1F6F5B</color>
+    <string name="app_name">نظام</string>
+    <string name="widget_description">يعرض دائرة التوازن ذات الثمانية قطاعات مع اختصارات سريعة للمنبه الصوتي والأدوات.</string>
+    <string name="widget_label">توازن نظام</string>
+    <style name="Theme.Nizam" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/nizam_background</item>
+        <item name="android:navigationBarColor">@color/nizam_background</item>
+    </style>
+</resources>

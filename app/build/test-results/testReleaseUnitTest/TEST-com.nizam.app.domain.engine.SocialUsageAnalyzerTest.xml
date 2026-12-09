@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.nizam.app.domain.engine.SocialUsageAnalyzerTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-07T16:59:26" hostname="RAZAN" time="0.014">
+  <properties/>
+  <testcase name="triggers daily limit alert pointing to psychological habits" classname="com.nizam.app.domain.engine.SocialUsageAnalyzerTest" time="0.011"/>
+  <testcase name="respects cooldown to avoid spamming alerts" classname="com.nizam.app.domain.engine.SocialUsageAnalyzerTest" time="0.0"/>
+  <testcase name="triggers late night screen alert pointing to sleep adhkar" classname="com.nizam.app.domain.engine.SocialUsageAnalyzerTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

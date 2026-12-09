@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.nizam.app.domain.engine.ContextualNotificationEngineTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-07T16:59:26" hostname="RAZAN" time="0.116">
+  <properties/>
+  <testcase name="selects highest priority neglected aspect outside quiet windows" classname="com.nizam.app.domain.engine.ContextualNotificationEngineTest" time="0.098"/>
+  <testcase name="suppresses notifications during sleep window including overnight wrap" classname="com.nizam.app.domain.engine.ContextualNotificationEngineTest" time="0.005"/>
+  <testcase name="uses gentle tone and reduces daily cap when stress is high" classname="com.nizam.app.domain.engine.ContextualNotificationEngineTest" time="0.001"/>
+  <testcase name="builds personalized female voice alarm phrase with user salutation" classname="com.nizam.app.domain.engine.ContextualNotificationEngineTest" time="0.011"/>
+  <testcase name="suppresses notifications during busy calendar or manual windows" classname="com.nizam.app.domain.engine.ContextualNotificationEngineTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

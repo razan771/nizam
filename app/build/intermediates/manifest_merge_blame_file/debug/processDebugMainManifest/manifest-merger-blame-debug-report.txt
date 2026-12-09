@@ -1,0 +1,519 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.nizam.app"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+11-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:5:5-77
+11-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:5:22-74
+12    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+12-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:6:5-79
+12-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:6:22-76
+13    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+13-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:7:5-81
+13-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:7:22-78
+14    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+14-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:8:5-77
+14-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:8:22-74
+15    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+15-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:9:5-92
+15-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:9:22-89
+16    <uses-permission android:name="android.permission.WAKE_LOCK" />
+16-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:10:5-68
+16-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:10:22-65
+17    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS" />
+17-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:11:5-13:47
+17-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:12:9-62
+18    <uses-permission android:name="android.permission.READ_CALENDAR" />
+18-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:14:5-72
+18-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:14:22-69
+19    <uses-permission android:name="android.permission.WRITE_CALENDAR" />
+19-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:15:5-73
+19-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:15:22-70
+20    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+20-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:24:5-79
+20-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:24:22-76
+21
+22    <permission
+22-->[androidx.core:core:1.15.0] C:\Users\rozna\.gradle\caches\8.9\transforms\b44e7296bd732af2692d303b5ae7a11c\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+23        android:name="com.nizam.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+23-->[androidx.core:core:1.15.0] C:\Users\rozna\.gradle\caches\8.9\transforms\b44e7296bd732af2692d303b5ae7a11c\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+24        android:protectionLevel="signature" />
+24-->[androidx.core:core:1.15.0] C:\Users\rozna\.gradle\caches\8.9\transforms\b44e7296bd732af2692d303b5ae7a11c\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+25
+26    <uses-permission android:name="com.nizam.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+26-->[androidx.core:core:1.15.0] C:\Users\rozna\.gradle\caches\8.9\transforms\b44e7296bd732af2692d303b5ae7a11c\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+26-->[androidx.core:core:1.15.0] C:\Users\rozna\.gradle\caches\8.9\transforms\b44e7296bd732af2692d303b5ae7a11c\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+27
+28    <application
+28-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:17:5-74:19
+29        android:name="com.nizam.app.NizamApplication"
+29-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:18:9-41
+30        android:allowBackup="true"
+30-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:19:9-35
+31        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+31-->[androidx.core:core:1.15.0] C:\Users\rozna\.gradle\caches\8.9\transforms\b44e7296bd732af2692d303b5ae7a11c\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+32        android:debuggable="true"
+33        android:extractNativeLibs="false"
+34        android:icon="@mipmap/ic_launcher"
+34-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:20:9-43
+35        android:label="@string/app_name"
+35-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:21:9-41
+36        android:roundIcon="@mipmap/ic_launcher"
+36-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:22:9-48
+37        android:supportsRtl="true"
+37-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:23:9-35
+38        android:theme="@style/Theme.Nizam" >
+38-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:24:9-43
+39        <activity
+39-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:26:9-43:20
+40            android:name="com.nizam.app.MainActivity"
+40-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:27:13-41
+41            android:exported="true"
+41-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:28:13-36
+42            android:launchMode="singleTop"
+42-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:29:13-43
+43            android:windowSoftInputMode="adjustResize" >
+43-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:30:13-55
+44            <intent-filter>
+44-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:31:13-34:29
+45                <action android:name="android.intent.action.MAIN" />
+45-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:32:17-69
+45-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:32:25-66
+46
+47                <category android:name="android.intent.category.LAUNCHER" />
+47-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:33:17-77
+47-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:33:27-74
+48            </intent-filter>
+49            <intent-filter>
+49-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:35:13-42:29
+50                <action android:name="android.intent.action.VIEW" />
+50-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:36:17-69
+50-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:36:25-66
+51
+52                <category android:name="android.intent.category.DEFAULT" />
+52-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:37:17-76
+52-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:37:27-73
+53                <category android:name="android.intent.category.BROWSABLE" />
+53-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:38:17-78
+53-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:38:27-75
+54
+55                <data
+55-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:39:17-41:46
+56                    android:host="aspect"
+56-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:40:21-42
+57                    android:scheme="nizam" />
+57-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:41:21-43
+58            </intent-filter>
+59        </activity>
+60
+61        <receiver
+61-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:45:9-47:40
+62            android:name="com.nizam.app.notification.AlarmReceiver"
+62-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:46:13-55
+63            android:exported="false" />
+63-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:47:13-37
+64        <receiver
+64-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:49:9-55:20
+65            android:name="com.nizam.app.notification.BootReceiver"
+65-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:50:13-54
+66            android:exported="true" >
+66-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:51:13-36
+67            <intent-filter>
+67-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:52:13-54:29
+68                <action android:name="android.intent.action.BOOT_COMPLETED" />
+68-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:53:17-79
+68-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:53:25-76
+69            </intent-filter>
+70        </receiver>
+71
+72        <service
+72-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:57:9-60:61
+73            android:name="com.nizam.app.notification.VoiceAlarmService"
+73-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:58:13-59
+74            android:exported="false"
+74-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:59:13-37
+75            android:foregroundServiceType="mediaPlayback" />
+75-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:60:13-58
+76
+77        <receiver
+77-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:62:9-72:20
+78            android:name="com.nizam.app.widget.NizamWidgetReceiver"
+78-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:63:13-55
+79            android:exported="true"
+79-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:64:13-36
+80            android:label="@string/widget_label" >
+80-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:65:13-49
+81            <intent-filter>
+81-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:66:13-68:29
+82                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+82-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:67:17-84
+82-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:67:25-81
+83            </intent-filter>
+84
+85            <meta-data
+85-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:69:13-71:61
+86                android:name="android.appwidget.provider"
+86-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:70:17-58
+87                android:resource="@xml/nizam_widget_info" />
+87-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:71:17-58
+88        </receiver>
+89
+90        <activity
+90-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:23:9-28:62
+91            android:name="androidx.glance.appwidget.action.ActionTrampolineActivity"
+91-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:24:13-85
+92            android:enabled="true"
+92-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:25:13-35
+93            android:excludeFromRecents="true"
+93-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:26:13-46
+94            android:exported="false"
+94-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:27:13-37
+95            android:theme="@android:style/Theme.NoDisplay" />
+95-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:28:13-59
+96        <activity
+96-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:29:9-36:81
+97            android:name="androidx.glance.appwidget.action.InvisibleActionTrampolineActivity"
+97-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:30:13-94
+98            android:enabled="true"
+98-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:31:13-35
+99            android:exported="false"
+99-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:32:13-37
+100            android:launchMode="singleInstance"
+100-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:33:13-48
+101            android:noHistory="true"
+101-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:34:13-37
+102            android:taskAffinity="androidx.glance.appwidget.ListAdapterCallbackTrampoline"
+102-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:35:13-91
+103            android:theme="@style/Widget.Glance.AppWidget.CallbackTrampoline" />
+103-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:36:13-78
+104
+105        <receiver
+105-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:38:9-41:40
+106            android:name="androidx.glance.appwidget.action.ActionCallbackBroadcastReceiver"
+106-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:39:13-92
+107            android:enabled="true"
+107-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:40:13-35
+108            android:exported="false" />
+108-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:41:13-37
+109        <receiver
+109-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:42:9-45:40
+110            android:name="androidx.glance.appwidget.UnmanagedSessionReceiver"
+110-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:43:13-78
+111            android:enabled="true"
+111-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:44:13-35
+112            android:exported="false" />
+112-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:45:13-37
+113        <receiver
+113-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:46:9-53:20
+114            android:name="androidx.glance.appwidget.MyPackageReplacedReceiver"
+114-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:47:13-79
+115            android:enabled="true"
+115-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:48:13-35
+116            android:exported="false" >
+116-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:49:13-37
+117            <intent-filter>
+117-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:50:13-52:29
+118                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+118-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:51:17-84
+118-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:51:25-81
+119            </intent-filter>
+120        </receiver>
+121
+122        <service
+122-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:55:9-58:72
+123            android:name="androidx.glance.appwidget.GlanceRemoteViewsService"
+123-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:56:13-78
+124            android:exported="true"
+124-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:57:13-36
+125            android:permission="android.permission.BIND_REMOTEVIEWS" />
+125-->[androidx.glance:glance-appwidget:1.1.1] C:\Users\rozna\.gradle\caches\8.9\transforms\85eae3e8f6b787c07a6d0e26a571cd30\transformed\glance-appwidget-1.1.1\AndroidManifest.xml:58:13-69
+126
+127        <provider
+127-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:29:9-37:20
+128            android:name="androidx.startup.InitializationProvider"
+128-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:30:13-67
+129            android:authorities="com.nizam.app.androidx-startup"
+129-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:31:13-68
+130            android:exported="false" >
+130-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:32:13-37
+131            <meta-data
+131-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:34:13-36:52
+132                android:name="androidx.work.WorkManagerInitializer"
+132-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:35:17-68
+133                android:value="androidx.startup" />
+133-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:36:17-49
+134            <meta-data
+134-->[androidx.emoji2:emoji2:1.3.0] C:\Users\rozna\.gradle\caches\8.9\transforms\57bb7a2c7452bbacf59de2ec703eea18\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+135                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+135-->[androidx.emoji2:emoji2:1.3.0] C:\Users\rozna\.gradle\caches\8.9\transforms\57bb7a2c7452bbacf59de2ec703eea18\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+136                android:value="androidx.startup" />
+136-->[androidx.emoji2:emoji2:1.3.0] C:\Users\rozna\.gradle\caches\8.9\transforms\57bb7a2c7452bbacf59de2ec703eea18\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+137            <meta-data
+137-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\rozna\.gradle\caches\8.9\transforms\b167967296f1b2f36d4b550d9a7ddcde\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
+138                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+138-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\rozna\.gradle\caches\8.9\transforms\b167967296f1b2f36d4b550d9a7ddcde\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
+139                android:value="androidx.startup" />
+139-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\rozna\.gradle\caches\8.9\transforms\b167967296f1b2f36d4b550d9a7ddcde\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
+140            <meta-data
+140-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\rozna\.gradle\caches\8.9\transforms\c3b699d1e1ded0dcc2429a43ed0c9b19\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+141                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+141-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\rozna\.gradle\caches\8.9\transforms\c3b699d1e1ded0dcc2429a43ed0c9b19\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+142                android:value="androidx.startup" />
+142-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\rozna\.gradle\caches\8.9\transforms\c3b699d1e1ded0dcc2429a43ed0c9b19\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+143        </provider>
+144
+145        <service
+145-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:39:9-45:35
+146            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+146-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:40:13-88
+147            android:directBootAware="false"
+147-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:41:13-44
+148            android:enabled="@bool/enable_system_alarm_service_default"
+148-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:42:13-72
+149            android:exported="false" />
+149-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:43:13-37
+150        <service
+150-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:46:9-52:35
+151            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+151-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:47:13-84
+152            android:directBootAware="false"
+152-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:48:13-44
+153            android:enabled="@bool/enable_system_job_service_default"
+153-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:49:13-70
+154            android:exported="true"
+154-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:50:13-36
+155            android:permission="android.permission.BIND_JOB_SERVICE" />
+155-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:51:13-69
+156        <service
+156-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:53:9-59:35
+157            android:name="androidx.work.impl.foreground.SystemForegroundService"
+157-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:54:13-81
+158            android:directBootAware="false"
+158-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:55:13-44
+159            android:enabled="@bool/enable_system_foreground_service_default"
+159-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:56:13-77
+160            android:exported="false" />
+160-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:57:13-37
+161
+162        <receiver
+162-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:61:9-66:35
+163            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+163-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:62:13-88
+164            android:directBootAware="false"
+164-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:63:13-44
+165            android:enabled="true"
+165-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:64:13-35
+166            android:exported="false" />
+166-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:65:13-37
+167        <receiver
+167-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:67:9-77:20
+168            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+168-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:68:13-106
+169            android:directBootAware="false"
+169-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:69:13-44
+170            android:enabled="false"
+170-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:70:13-36
+171            android:exported="false" >
+171-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:71:13-37
+172            <intent-filter>
+172-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:73:13-76:29
+173                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+173-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:74:17-87
+173-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:74:25-84
+174                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+174-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:75:17-90
+174-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:75:25-87
+175            </intent-filter>
+176        </receiver>
+177        <receiver
+177-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:78:9-88:20
+178            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+178-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:79:13-104
+179            android:directBootAware="false"
+179-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:80:13-44
+180            android:enabled="false"
+180-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:81:13-36
+181            android:exported="false" >
+181-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:82:13-37
+182            <intent-filter>
+182-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:84:13-87:29
+183                <action android:name="android.intent.action.BATTERY_OKAY" />
+183-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:85:17-77
+183-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:85:25-74
+184                <action android:name="android.intent.action.BATTERY_LOW" />
+184-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:86:17-76
+184-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:86:25-73
+185            </intent-filter>
+186        </receiver>
+187        <receiver
+187-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:89:9-99:20
+188            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+188-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:90:13-104
+189            android:directBootAware="false"
+189-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:91:13-44
+190            android:enabled="false"
+190-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:92:13-36
+191            android:exported="false" >
+191-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:93:13-37
+192            <intent-filter>
+192-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:95:13-98:29
+193                <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+193-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:96:17-83
+193-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:96:25-80
+194                <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+194-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:97:17-82
+194-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:97:25-79
+195            </intent-filter>
+196        </receiver>
+197        <receiver
+197-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:100:9-109:20
+198            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+198-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:101:13-103
+199            android:directBootAware="false"
+199-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:102:13-44
+200            android:enabled="false"
+200-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:103:13-36
+201            android:exported="false" >
+201-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:104:13-37
+202            <intent-filter>
+202-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:106:13-108:29
+203                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+203-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:107:17-79
+203-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:107:25-76
+204            </intent-filter>
+205        </receiver>
+206        <receiver
+206-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:110:9-121:20
+207            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+207-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:111:13-88
+208            android:directBootAware="false"
+208-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:112:13-44
+209            android:enabled="false"
+209-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:113:13-36
+210            android:exported="false" >
+210-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:114:13-37
+211            <intent-filter>
+211-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:116:13-120:29
+212                <action android:name="android.intent.action.BOOT_COMPLETED" />
+212-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:53:17-79
+212-->C:\Users\rozna\OneDrive\Desktop\netham\app\src\main\AndroidManifest.xml:53:25-76
+213                <action android:name="android.intent.action.TIME_SET" />
+213-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:118:17-73
+213-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:118:25-70
+214                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+214-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:119:17-81
+214-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:119:25-78
+215            </intent-filter>
+216        </receiver>
+217        <receiver
+217-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:122:9-131:20
+218            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+218-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:123:13-99
+219            android:directBootAware="false"
+219-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:124:13-44
+220            android:enabled="@bool/enable_system_alarm_service_default"
+220-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:125:13-72
+221            android:exported="false" >
+221-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:126:13-37
+222            <intent-filter>
+222-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:128:13-130:29
+223                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+223-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:129:17-98
+223-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:129:25-95
+224            </intent-filter>
+225        </receiver>
+226        <receiver
+226-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:132:9-142:20
+227            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+227-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:133:13-78
+228            android:directBootAware="false"
+228-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:134:13-44
+229            android:enabled="true"
+229-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:135:13-35
+230            android:exported="true"
+230-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:136:13-36
+231            android:permission="android.permission.DUMP" >
+231-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:137:13-57
+232            <intent-filter>
+232-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:139:13-141:29
+233                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+233-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:140:17-88
+233-->[androidx.work:work-runtime:2.9.1] C:\Users\rozna\.gradle\caches\8.9\transforms\848fc6c2f7e7cbea27e39c4e2929e2fb\transformed\work-runtime-2.9.1\AndroidManifest.xml:140:25-85
+234            </intent-filter>
+235        </receiver>
+236
+237        <service
+237-->[androidx.core:core-remoteviews:1.1.0] C:\Users\rozna\.gradle\caches\8.9\transforms\610ee8923bf703420bdc7cdca2307e17\transformed\core-remoteviews-1.1.0\AndroidManifest.xml:24:9-27:63
+238            android:name="androidx.core.widget.RemoteViewsCompatService"
+238-->[androidx.core:core-remoteviews:1.1.0] C:\Users\rozna\.gradle\caches\8.9\transforms\610ee8923bf703420bdc7cdca2307e17\transformed\core-remoteviews-1.1.0\AndroidManifest.xml:25:13-73
+239            android:permission="android.permission.BIND_REMOTEVIEWS" />
+239-->[androidx.core:core-remoteviews:1.1.0] C:\Users\rozna\.gradle\caches\8.9\transforms\610ee8923bf703420bdc7cdca2307e17\transformed\core-remoteviews-1.1.0\AndroidManifest.xml:26:13-69
+240
+241        <activity
+241-->[androidx.compose.ui:ui-test-manifest:1.7.5] C:\Users\rozna\.gradle\caches\8.9\transforms\00e039190fe9ccf649d9993fa832e259\transformed\ui-test-manifest-1.7.5\AndroidManifest.xml:23:9-25:39
+242            android:name="androidx.activity.ComponentActivity"
+242-->[androidx.compose.ui:ui-test-manifest:1.7.5] C:\Users\rozna\.gradle\caches\8.9\transforms\00e039190fe9ccf649d9993fa832e259\transformed\ui-test-manifest-1.7.5\AndroidManifest.xml:24:13-63
+243            android:exported="true" />
+243-->[androidx.compose.ui:ui-test-manifest:1.7.5] C:\Users\rozna\.gradle\caches\8.9\transforms\00e039190fe9ccf649d9993fa832e259\transformed\ui-test-manifest-1.7.5\AndroidManifest.xml:25:13-36
+244        <activity
+244-->[androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\rozna\.gradle\caches\8.9\transforms\f2ee052c010d3801a07cf6241b6c5c0f\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+245            android:name="androidx.compose.ui.tooling.PreviewActivity"
+245-->[androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\rozna\.gradle\caches\8.9\transforms\f2ee052c010d3801a07cf6241b6c5c0f\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+246            android:exported="true" />
+246-->[androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\rozna\.gradle\caches\8.9\transforms\f2ee052c010d3801a07cf6241b6c5c0f\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+247
+248        <service
+248-->[androidx.room:room-runtime:2.6.1] C:\Users\rozna\.gradle\caches\8.9\transforms\5452908f8d3340e87fe7b6f9c4d34d64\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+249            android:name="androidx.room.MultiInstanceInvalidationService"
+249-->[androidx.room:room-runtime:2.6.1] C:\Users\rozna\.gradle\caches\8.9\transforms\5452908f8d3340e87fe7b6f9c4d34d64\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+250            android:directBootAware="true"
+250-->[androidx.room:room-runtime:2.6.1] C:\Users\rozna\.gradle\caches\8.9\transforms\5452908f8d3340e87fe7b6f9c4d34d64\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+251            android:exported="false" />
+251-->[androidx.room:room-runtime:2.6.1] C:\Users\rozna\.gradle\caches\8.9\transforms\5452908f8d3340e87fe7b6f9c4d34d64\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+252
+253        <receiver
+253-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\rozna\.gradle\caches\8.9\transforms\c3b699d1e1ded0dcc2429a43ed0c9b19\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+254            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+254-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\rozna\.gradle\caches\8.9\transforms\c3b699d1e1ded0dcc2429a43ed0c9b19\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+255            android:directBootAware="false"
+255-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\rozna\.gradle\caches\8.9\transforms\c3b699d1e1ded0dcc2429a43ed0c9b19\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+256            android:enabled="true"
+256-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\rozna\.gradle\caches\8.9\transforms\c3b699d1e1ded0dcc2429a43ed0c9b19\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+257            android:exported="true"
+257-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\rozna\.gradle\caches\8.9\transforms\c3b699d1e1ded0dcc2429a43ed0c9b19\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+258            android:permission="android.permission.DUMP" >
+258-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\rozna\.gradle\caches\8.9\transforms\c3b699d1e1ded0dcc2429a43ed0c9b19\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+259            <intent-filter>
+259-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\rozna\.gradle\caches\8.9\transforms\c3b699d1e1ded0dcc2429a43ed0c9b19\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+260                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+260-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\rozna\.gradle\caches\8.9\transforms\c3b699d1e1ded0dcc2429a43ed0c9b19\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+260-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\rozna\.gradle\caches\8.9\transforms\c3b699d1e1ded0dcc2429a43ed0c9b19\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+261            </intent-filter>
+262            <intent-filter>
+262-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\rozna\.gradle\caches\8.9\transforms\c3b699d1e1ded0dcc2429a43ed0c9b19\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+263                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+263-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\rozna\.gradle\caches\8.9\transforms\c3b699d1e1ded0dcc2429a43ed0c9b19\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+263-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\rozna\.gradle\caches\8.9\transforms\c3b699d1e1ded0dcc2429a43ed0c9b19\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+264            </intent-filter>
+265            <intent-filter>
+265-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\rozna\.gradle\caches\8.9\transforms\c3b699d1e1ded0dcc2429a43ed0c9b19\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+266                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+266-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\rozna\.gradle\caches\8.9\transforms\c3b699d1e1ded0dcc2429a43ed0c9b19\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+266-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\rozna\.gradle\caches\8.9\transforms\c3b699d1e1ded0dcc2429a43ed0c9b19\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+267            </intent-filter>
+268            <intent-filter>
+268-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\rozna\.gradle\caches\8.9\transforms\c3b699d1e1ded0dcc2429a43ed0c9b19\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+269                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+269-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\rozna\.gradle\caches\8.9\transforms\c3b699d1e1ded0dcc2429a43ed0c9b19\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+269-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\rozna\.gradle\caches\8.9\transforms\c3b699d1e1ded0dcc2429a43ed0c9b19\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+270            </intent-filter>
+271        </receiver>
+272    </application>
+273
+274</manifest>
